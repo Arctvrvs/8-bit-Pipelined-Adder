@@ -149,9 +149,3 @@ related course, follow your institution's academic-integrity and collaboration
 rules. Cadence, NCSU CDK, TSMC, and Texas A&M University names belong to their
 respective owners; their mention does not imply endorsement. No third-party PDK
 or course handout is distributed by this repository.
-
-## License
-
-No license has been selected yet. Until the repository owner adds one, the
-contents remain under the owner's default copyright and are not licensed for
-reuse.
