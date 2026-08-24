@@ -1,0 +1,5 @@
+# Copy this file to cds.lib.local, then update the path for your installation.
+# The included NCSU CDK mapping must define NCSU_TechLib_tsmc02,
+# NCSU_Analog_Parts, and NCSU_Digital_Parts.
+
+# INCLUDE /absolute/path/to/your/ncsu-cdk/cds.lib

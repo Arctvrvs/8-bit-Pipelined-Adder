@@ -1,0 +1,4 @@
+# Portable mapping for this repository's OpenAccess library.
+# Site- and machine-specific NCSU CDK mappings belong in cds.lib.local.
+SOFTINCLUDE ./cds.lib.local
+DEFINE Design ./Design

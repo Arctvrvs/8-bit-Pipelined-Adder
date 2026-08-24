@@ -1,0 +1,64 @@
+# Local reference material whose redistribution rights are not established
+/docs/reference/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local Cadence/PDK library mapping
+/cds.lib.local
+
+# Cadence/Virtuoso locks, transcripts, backups, and session logs
+*.cdslck*
+CDS.log
+CDS.log.*
+cds.log
+cds.log.*
+virtuoso.log
+virtuoso.log.*
+libManager.log
+libManager.log.*
+*.key
+*.key.*
+*.il~
+*.oa~
+*.oa.bak
+
+# ADE/Spectre netlists and generated results
+psf/
+psf*/
+simulation/
+spectre.out
+spectre.log
+input.scs
+netlist/
+netlistHeader
+runSimulation
+runObjFile
+ahdlSimDB/
+ihnh/
+ihbl/
+
+# Digital simulation and waveforms
+INCA_libs/
+xcelium.d/
+.simvision/
+waves.shm/
+*.shm/
+*.raw
+*.raw/
+*.trn
+*.dsn
+*.SAV
+*.vcd
+*.fsdb
+
+# General temporary files
+*.tmp
+*.bak

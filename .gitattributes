@@ -1,0 +1,12 @@
+* text=auto
+
+*.md text eol=lf
+*.lib text eol=lf
+*.example text eol=lf
+*.tag text eol=lf
+.oalib text eol=lf
+
+*.oa binary
+*.dm binary
+*.png binary
+*.pdf binary
